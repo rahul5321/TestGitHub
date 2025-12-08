@@ -5,4 +5,7 @@ public with sharing class HelloWorldClass {
     public integer addNumbers(integer a, integer b) {
         return a + b;
     }
+    public integer subtractTwoNumbers(integer a, integer b) {
+        return a - b;
+    }
 }
