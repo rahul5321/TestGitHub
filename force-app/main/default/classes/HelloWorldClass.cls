@@ -2,4 +2,7 @@ public with sharing class HelloWorldClass {
     public void printMessage() {
         system.debug('Hello World');
     }
+    public integer addNumbers(integer a, integer b) {
+        return a + b;
+    }
 }
