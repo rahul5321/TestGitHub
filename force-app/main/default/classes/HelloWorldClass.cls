@@ -8,4 +8,7 @@ public with sharing class HelloWorldClass {
     public integer subtractNumbers(integer a, integer b) {
         return a - b;
     }
+    public integer subtractTwoNumbers(integer a, integer b) {
+        return a - b;
+    }
 }
