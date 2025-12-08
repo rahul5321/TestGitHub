@@ -11,4 +11,7 @@ public with sharing class HelloWorldClass {
     public integer subtractTwoNumbers(integer a, integer b) {
         return a - b;
     }
+    public integer subtractThreeNumbers(integer a, integer b, integer c) {
+        return a - b - c;
+    }
 }
